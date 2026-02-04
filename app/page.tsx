@@ -71,7 +71,7 @@ export default function Home() {
             </div>
             <h3 className="text-xl font-semibold text-neutral-900">No products found</h3>
             <p className="text-neutral-500 mt-2 max-w-md mx-auto">
-              We couldn't find any products matching your search. Try adjusting your filters.
+              We couldn&apos;t find any products matching your search. Try adjusting your filters.
             </p>
             <Button
               variant="link"
